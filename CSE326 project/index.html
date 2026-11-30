@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hostel Mess Management and Feedback System - LPU">
+  <title>🍽️ LPU Hostel Mess Menu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <input type="radio" name="day" id="r-monday" class="day-radio" checked>
+  <input type="radio" name="day" id="r-tuesday" class="day-radio">
+  <input type="radio" name="day" id="r-wednesday" class="day-radio">
+  <input type="radio" name="day" id="r-thursday" class="day-radio">
+  <input type="radio" name="day" id="r-friday" class="day-radio">
+  <input type="radio" name="day" id="r-saturday" class="day-radio">
+  <input type="radio" name="day" id="r-sunday" class="day-radio">
+
+  <header>
+    <div class="navbar">
+      <div class="logo"><span>🍲</span> Hostel Mess</div>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#timetable">Weekly Menu</a>
+        <a href="#special">Today's Special</a>
+        <a href="#feedback">Feedback</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="container">
+      <h1>🍽️ Hostel Mess Menu 🍛</h1>
+      <p>🎓 Lovely Professional University. Check the weekly menu, discover the special of the day, and share your feedback to help us serve you better.</p>
+      <div class="hero-badges">
+        <span>🌅 Breakfast</span>
+        <span>☀️ Lunch</span>
+        <span>🌙 Dinner</span>
+      </div>
+      <img src="banner.svg" alt="Delicious hostel food">
+    </div>
+  </section>
+
+  <section id="timetable">
+    <div class="container">
+      <h2 class="section-title">Weekly Mess Timetable</h2>
+      <p class="section-sub">Select a day to view its meal schedule</p>
+
+      <div class="timetable">
+        <div class="tabs">
+          <label for="r-monday">Monday</label>
+          <label for="r-tuesday">Tuesday</label>
+          <label for="r-wednesday">Wednesday</label>
+          <label for="r-thursday">Thursday</label>
+          <label for="r-friday">Friday</label>
+          <label for="r-saturday">Saturday</label>
+          <label for="r-sunday">Sunday</label>
+        </div>
+
+        <div class="day-panels">
+
+          <div class="day-panel" id="panel-mon">
+            <h3 class="day-title">🌞 Monday</h3>
+            <div class="meals-grid">
+              <div class="meal-card">
+                <img class="meal-img" src="breakfast.svg" alt="Breakfast">
+                <h4>🌅 Breakfast</h4>
+                <ul>
+                  <li>Stuffed Mix Paratha</li><li>Packed Curd</li><li>Veg Stuffed Toast</li><li>Tomato Ketchup</li><li>Idli with Sambhar</li><li>Coconut Chutney</li><li>Moong Sprouts</li><li>Sweet Dalia</li><li>Brown Bread</li><li>Jam</li><li>Cornflakes</li><li>Masala Tea</li><li>Coffee</li><li>Plain Milk</li>
+                </ul>
+              </div>
+              <div class="meal-card">
+                <img class="meal-img" src="lunch.svg" alt="Lunch">
+                <h4>☀️ Lunch</h4>
+                <ul>
+                  <li>Mudha Pappu</li><li>Tomato Meal Maker</li><li>Plain Rice</li><li>Dal Miljuli</li><li>Bhindi Masala</li><li>Veg Pulao</li><li>Plain Curd</li><li>Roti</li><li>Fryums</li><li>Green Salad</li>
+                </ul>
+              </div>
+              <div class="meal-card">
+                <img class="meal-img" src="dinner.svg" alt="Dinner">
+                <h4>🌙 Dinner</h4>
+                <ul>
+                  <li>Majjiga Pulusu</li><li>Donda Kaya Fry</li><li>Plain Rice</li><li>Sabut Masoor Dal</li><li>Palak Paneer / Kadai</li><li>Veg Dum Biryani</li><li>Roti / Litti</li><li>Green Salad</li><li>Semiya Kheer</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="day-panel" id="panel-tue">
+            <h3 class="day-title">🔥 Tuesday</h3>
+            <div class="meals-grid">
+              <div class="meal-card">
+                <img class="meal-img" src="breakfast.svg" alt="Breakfast">
+                <h4>🌅 Breakfast</h4>
+                <ul>
+                  <li>Poori</li><li>Aloo Curry</li><li>Vermicelli Upma</li><li>Tomato Ketchup</li><li>Peanut Chutney</li><li>Jam</li><li>Cornflakes</li><li>Masala Tea</li><li>Coffee</li><li>Plain Milk</li>
+                </ul>
+              </div>
+              <div class="meal-card">
+                <img class="meal-img" src="lunch.svg" alt="Lunch">
+                <h4>☀️ Lunch</h4>
+                <ul>
+                  <li>Vankaya Curry</li><li>Mor Kuzhambu</li><li>Lemon Rice</li><li>Yellow Dal Fry</li><li>Mix Veg</li><li>Plain Rice</li><li>Plain Curd</li><li>Roti</li><li>Fryums</li><li>Green Salad</li>
+                </ul>
+              </div>
+              <div class="meal-card">
+                <img class="meal-img" src="dinner.svg" alt="Dinner">
+                <h4>🌙 Dinner</h4>
+                <ul>
+                  <li>Beerakaya Pappu</li><li>Vada Curry</li><li>Plain Rice</li><li>Maah Ki Dal</li><li>Mushroom Matar / Methi</li><li>Jeera Rice</li><li>Roti</li><li>Fryums</li><li>Besan Burfi</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="day-panel" id="panel-wed">
+            <h3 class="day-title">🌿 Wednesday</h3>
+            <div class="meals-grid">
+              <div class="meal-card">
+                <img class="meal-img" src="breakfast.svg" alt="Breakfast">
+                <h4>🌅 Breakfast</h4>
+                <ul>
+                  <li>Kulcha (Toasted)</li><li>Chana / Matar Gravy</li><li>Vegetable Macaroni</li><li>Tomato Ketchup</li><li>Coconut Chutney</li><li>Vegetable Dalia</li><li>Brown Bread</li><li>Jam</li><li>Cornflakes</li><li>Masala Tea</li><li>Coffee</li><li>Plain Milk</li>
+                </ul>
+              </div>
+              <div class="meal-card">
+                <img class="meal-img" src="lunch.svg" alt="Lunch">
+                <h4>☀️ Lunch</h4>
+                <ul>
+                  <li>Tomato Pappu</li><li>Veg 65 / Mirchi Bajji</li><li>Bisi Belle Bath</li><li>Rajma</li><li>Louki / Tori Lababdar</li><li>Jeera Onion Pulao</li><li>Lauki Mint Raita</li><li>Roti</li><li>Green Salad</li>
+                </ul>
+              </div>
+              <div class="meal-card">
+                <img class="meal-img" src="dinner.svg" alt="Dinner">
+                <h4>🌙 Dinner</h4>
+                <ul>
+                  <li>Tamarind Rasam</li><li>Potato Peas Poriyal</li><li>Plain Rice</li><li>Dal Palak</li><li>Aloo Bengan Chokha</li><li>Paneer Do Pyaza</li><li>Matar Pulao</li><li>Roti</li><li>Fryums</li><li>Rasgulla</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="day-panel" id="panel-thu">
+            <h3 class="day-title">⚡ Thursday</h3>
+            <div class="meals-grid">
+              <div class="meal-card">
+                <img class="meal-img" src="breakfast.svg" alt="Breakfast">
+                <h4>🌅 Breakfast</h4>
+                <ul>
+                  <li>Plain Paratha</li><li>Aloo Bhujia</li><li>Vegetable Macaroni</li><li>Tomato Ketchup</li><li>Mix Veg Uthappam</li><li>Peanut Chutney</li><li>Mix Dal Sprouts</li><li>White Bread</li><li>Jam</li><li>Cornflakes</li><li>Masala Tea</li><li>Coffee</li><li>Plain Milk</li>
+                </ul>
+              </div>
+              <div class="meal-card">
+                <img class="meal-img" src="lunch.svg" alt="Lunch">
+                <h4>☀️ Lunch</h4>
+                <ul>
+                  <li>Pachi Pulusu</li><li>Mix Veg Poriyal</li><li>Plain Rice</li><li>Punjabi Kadhi Pakoda</li><li>Aloo Mutter Gravy</li><li>Majjiga Pulusu</li><li>Roti</li><li>Pickled Salad</li>
+                </ul>
+              </div>
+              <div class="meal-card">
+                <img class="meal-img" src="dinner.svg" alt="Dinner">
+                <h4>🌙 Dinner</h4>
+                <ul>
+                  <li>Kandhi Pappu</li><li>Meal Maker Curry</li><li>Plain Rice</li><li>Arhar Dal</li><li>Mix Veg</li><li>Roti</li><li>Ajwain Roti</li><li>Fryums</li><li>Balushahi</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="day-panel" id="panel-fri">
+            <h3 class="day-title">🎉 Friday</h3>
+            <div class="meals-grid">
+              <div class="meal-card">
+                <img class="meal-img" src="breakfast.svg" alt="Breakfast">
+                <h4>🌅 Breakfast</h4>
+                <ul>
+                  <li>Stuffed Mooli / Onion Paratha</li><li>Packed Curd</li><li>Aloo Bonda</li><li>Tomato Ketchup</li><li>Vegetable Rawa Upma</li><li>Tomato Gojju</li><li>Black Chana Sprouts</li><li>Brown Bread</li><li>Jam</li><li>Cornflakes</li><li>Masala Tea</li><li>Coffee</li><li>Plain Milk</li>
+                </ul>
+              </div>
+              <div class="meal-card">
+                <img class="meal-img" src="lunch.svg" alt="Lunch">
+                <h4>☀️ Lunch</h4>
+                <ul>
+                  <li>Sambhar</li><li>Bagara Baingan</li><li>Plain Rice</li><li>Black Channa</li><li>Mix Veg Kofta</li><li>Veg Pulao</li><li>Fruit Raita</li><li>Roti</li><li>Green Salad</li>
+                </ul>
+              </div>
+              <div class="meal-card">
+                <img class="meal-img" src="dinner.svg" alt="Dinner">
+                <h4>🌙 Dinner</h4>
+                <ul>
+                  <li>Vengaya Sambhar (Onion)</li><li>Artikai Vepudu</li><li>Soya &amp; Matar Dum Biryani</li><li>Rajma</li><li>Aloo Shimla</li><li>Plain Rice</li><li>Roti</li><li>Green Salad</li><li>Kheer</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="day-panel" id="panel-sat">
+            <h3 class="day-title">🌈 Saturday</h3>
+            <div class="meals-grid">
+              <div class="meal-card">
+                <img class="meal-img" src="breakfast.svg" alt="Breakfast">
+                <h4>🌅 Breakfast</h4>
+                <ul>
+                  <li>Soya Paneer Paratha</li><li>Pickle</li><li>Sweet Dahi</li><li>Tomato Ketchup</li><li>Vegetable Poha with Sambhar</li><li>Peanut Chutney</li><li>Mixed Cut Fruits</li><li>White Bread</li><li>Jam</li><li>Cornflakes</li><li>Masala Tea</li><li>Coffee</li><li>Plain Milk</li>
+                </ul>
+              </div>
+              <div class="meal-card">
+                <img class="meal-img" src="lunch.svg" alt="Lunch">
+                <h4>☀️ Lunch</h4>
+                <ul>
+                  <li>Senaga Pappu</li><li>Paruppu Urundai Kulambu</li><li>Khuska</li><li>Matar Paneer / Matar Mushroom</li><li>Arbi Ajwaini Masala</li><li>Plain Rice</li><li>Dahi Bhalla</li><li>Roti</li><li>Green Salad</li>
+                </ul>
+              </div>
+              <div class="meal-card">
+                <img class="meal-img" src="dinner.svg" alt="Dinner">
+                <h4>🌙 Dinner</h4>
+                <ul>
+                  <li>Tomato Rasam</li><li>Bhindi Pulusu</li><li>Tomato Rice</li><li>Dal Palak</li><li>Roti</li><li>Fryums</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="day-panel" id="panel-sun">
+            <h3 class="day-title">😴 Sunday</h3>
+            <div class="meals-grid">
+              <div class="meal-card">
+                <img class="meal-img" src="breakfast.svg" alt="Breakfast">
+                <h4>🌅 Breakfast</h4>
+                <ul>
+                  <li>Masala Dosa</li><li>Sambhar</li><li>Cold Sandwich</li><li>Tomato Ketchup</li><li>Coconut Chutney</li><li>White Bread</li><li>Jam</li><li>Cornflakes</li><li>Masala Tea</li><li>Coffee</li><li>Plain Milk</li>
+                </ul>
+              </div>
+              <div class="meal-card">
+                <img class="meal-img" src="lunch.svg" alt="Lunch">
+                <h4>☀️ Lunch</h4>
+                <ul>
+                  <li>Kara Kuzhambu</li><li>Cabbage Poriyal</li><li>Puliyodharai</li><li>Pindi Chole</li><li>Aloo Pyaz Masaledar</li><li>Plain Rice</li><li>Boondi Raita</li><li>Roti</li><li>Pickled Salad</li>
+                </ul>
+              </div>
+              <div class="meal-card">
+                <img class="meal-img" src="dinner.svg" alt="Dinner">
+                <h4>🌙 Dinner</h4>
+                <ul>
+                  <li>Mysore Sambhar</li><li>Zimikand Pulusu</li><li>Plain Rice</li><li>Moong Chhilka Dal</li><li>Gatta Curry</li><li>Bhuna Onion Pulao</li><li>Roti</li><li>Fryums</li><li>Gulab Jamun</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="special">
+    <div class="container">
+      <h2 class="section-title">🌟 Special of the Day</h2>
+      <p class="section-sub">Changes with the day you select in the weekly menu</p>
+
+      <div class="special-banner" id="sp-mon">
+        <div class="special-info">
+          <span class="badge-chef">⭐ MONDAY SPECIAL</span>
+          <h3>Semiya Kheer</h3>
+          <p>Vermicelli cooked in milk. Gives carbs and some calcium; it is sweet, so enjoy in moderation.</p>
+        </div>
+        <div class="special-emoji">🥣</div>
+      </div>
+
+      <div class="special-banner" id="sp-tue">
+        <div class="special-info">
+          <span class="badge-chef">⭐ TUESDAY SPECIAL</span>
+          <h3>Besan Burfi</h3>
+          <p>Made from gram flour, so it has a little protein, but it is rich in ghee and sugar.</p>
+        </div>
+        <div class="special-emoji">🍬</div>
+      </div>
+
+      <div class="special-banner" id="sp-wed">
+        <div class="special-info">
+          <span class="badge-chef">⭐ WEDNESDAY SPECIAL</span>
+          <h3>Rasgulla</h3>
+          <p>Soft paneer balls in light syrup. Has milk protein and is not fried, but still sugary.</p>
+        </div>
+        <div class="special-emoji">🍡</div>
+      </div>
+
+      <div class="special-banner" id="sp-thu">
+        <div class="special-info">
+          <span class="badge-chef">⭐ THURSDAY SPECIAL</span>
+          <h3>Balushahi</h3>
+          <p>Deep-fried and sugar-glazed, so it is high in fat and sugar. Best as an occasional treat.</p>
+        </div>
+        <div class="special-emoji">🍩</div>
+      </div>
+
+      <div class="special-banner" id="sp-fri">
+        <div class="special-info">
+          <span class="badge-chef">⭐ FRIDAY SPECIAL</span>
+          <h3>Kheer</h3>
+          <p>Rice cooked in milk. Gives carbs and calcium; it is sweet, so enjoy in moderation.</p>
+        </div>
+        <div class="special-emoji">🍚</div>
+      </div>
+
+      <div class="special-banner" id="sp-sat">
+        <div class="special-info">
+          <span class="badge-chef">⭐ SATURDAY SPECIAL</span>
+          <h3>Dahi Bhalla</h3>
+          <p>Lentil dumplings in curd. Gives protein and the goodness of curd.</p>
+        </div>
+        <div class="special-emoji">🥛</div>
+      </div>
+
+      <div class="special-banner" id="sp-sun">
+        <div class="special-info">
+          <span class="badge-chef">⭐ SUNDAY SPECIAL</span>
+          <h3>Gulab Jamun</h3>
+          <p>Fried milk dumplings in sugar syrup. Full of energy but high in sugar, so enjoy in moderation.</p>
+        </div>
+        <div class="special-emoji">🍮</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="feedback">
+    <div class="container">
+      <h2 class="section-title">💬 Rate a Meal</h2>
+      <p class="section-sub">Your feedback helps us improve the mess experience</p>
+
+      <div class="feedback-wrapper">
+        <div class="card">
+          <form action="#feedback" method="get">
+            <div class="form-group">
+              <label for="meal-select">🍽️ Meal</label>
+              <select id="meal-select" name="meal">
+                <option>🌅 Breakfast</option>
+                <option>☀️ Lunch</option>
+                <option>🌙 Dinner</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label>⭐ Your Rating</label>
+              <div class="star-rating">
+                <input type="radio" id="star5" name="rating" value="5">
+                <label for="star5">★</label>
+                <input type="radio" id="star4" name="rating" value="4">
+                <label for="star4">★</label>
+                <input type="radio" id="star3" name="rating" value="3" checked>
+                <label for="star3">★</label>
+                <input type="radio" id="star2" name="rating" value="2">
+                <label for="star2">★</label>
+                <input type="radio" id="star1" name="rating" value="1">
+                <label for="star1">★</label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="comment">📝 Review</label>
+              <textarea id="comment" name="comment" rows="3" placeholder="How was the food? 😋"></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">📨 Submit Feedback</button>
+          </form>
+        </div>
+
+        <div class="card">
+          <h3>Why Feedback Matters</h3>
+          <p>Every rating and comment helps our mess committee plan better meals, maintain hygiene standards, and serve food on time.</p>
+          <p>Your responses are reviewed weekly by the hostel mess committee to improve menu quality and variety.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="summary">
+    <div class="container">
+      <h2 class="section-title">Feedback Summary</h2>
+      <p class="section-sub">This week's overall mess performance</p>
+
+      <div class="summary-grid">
+        <div class="card avg-card">
+          <div class="avg-value">4.2/5</div>
+          <div>⭐ Average Rating</div>
+        </div>
+
+        <div class="card summary-card">
+          <div class="summary-top">
+            <span>👍 Food Quality</span>
+            <span class="value">85%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill fill-85"></div>
+          </div>
+        </div>
+
+        <div class="card summary-card">
+          <div class="summary-top">
+            <span>🍽️ Taste</span>
+            <span class="value">80%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill fill-80"></div>
+          </div>
+        </div>
+
+        <div class="card summary-card">
+          <div class="summary-top">
+            <span>🧼 Hygiene</span>
+            <span class="value">90%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill fill-90"></div>
+          </div>
+        </div>
+
+        <div class="card summary-card">
+          <div class="summary-top">
+            <span>⏰ Timeliness</span>
+            <span class="value">75%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill fill-75"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Hostel Mess Management &amp; Feedback System</p>
+    <p>💻 CSE326 Internet Programming Project</p>
+  </footer>
+</body>
+</html>
